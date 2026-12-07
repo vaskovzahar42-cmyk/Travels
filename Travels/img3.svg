@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+  <defs>
+    <linearGradient id="shirt1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4fb8b2"/>
+      <stop offset="1" stop-color="#2e9893"/>
+    </linearGradient>
+    <linearGradient id="shirt2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a9ce0"/>
+      <stop offset="1" stop-color="#3577c2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- конфеті -->
+  <g>
+    <circle cx="70" cy="55" r="5" fill="#ffb703"/>
+    <circle cx="105" cy="32" r="4" fill="#4cc9f0"/>
+    <circle cx="140" cy="70" r="3.5" fill="#f72585"/>
+    <circle cx="185" cy="40" r="5" fill="#90be6d"/>
+    <circle cx="230" cy="60" r="3" fill="#f9844a"/>
+    <circle cx="330" cy="40" r="4" fill="#4cc9f0"/>
+    <circle cx="370" cy="70" r="3.5" fill="#f72585"/>
+    <circle cx="420" cy="45" r="5" fill="#ffd166"/>
+    <circle cx="470" cy="65" r="4" fill="#90be6d"/>
+    <circle cx="510" cy="38" r="3" fill="#f9844a"/>
+    <circle cx="545" cy="70" r="5" fill="#4cc9f0"/>
+    <circle cx="400" cy="112" r="3" fill="#ffb703"/>
+    <circle cx="90" cy="128" r="3" fill="#f72585"/>
+    <circle cx="525" cy="128" r="4" fill="#90be6d"/>
+    <rect x="300" y="25" width="9" height="4" rx="2" fill="#f72585" transform="rotate(25 304 27)"/>
+    <rect x="160" y="105" width="9" height="4" rx="2" fill="#4cc9f0" transform="rotate(-20 164 107)"/>
+    <rect x="480" y="100" width="9" height="4" rx="2" fill="#ffb703" transform="rotate(30 484 102)"/>
+  </g>
+
+  <!-- повідомлення -->
+  <g>
+    <rect x="72" y="108" width="118" height="60" rx="16" fill="#eaf5ff" stroke="#cfe8fb" stroke-width="2"/>
+    <path d="M112 168 L122 188 L132 168 Z" fill="#eaf5ff" stroke="#cfe8fb" stroke-width="2"/>
+    <circle cx="105" cy="138" r="5" fill="#4a9fe0"/>
+    <circle cx="123" cy="138" r="5" fill="#4a9fe0"/>
+    <circle cx="141" cy="138" r="5" fill="#4a9fe0"/>
+  </g>
+  <g>
+    <rect x="414" y="92" width="112" height="58" rx="16" fill="#fff0ed" stroke="#ffd5ce" stroke-width="2"/>
+    <path d="M482 150 L492 170 L502 150 Z" fill="#fff0ed" stroke="#ffd5ce" stroke-width="2"/>
+    <circle cx="447" cy="121" r="5" fill="#f2695c"/>
+    <circle cx="465" cy="121" r="5" fill="#f2695c"/>
+    <circle cx="483" cy="121" r="5" fill="#f2695c"/>
+  </g>
+
+  <!-- стіл -->
+  <rect x="60" y="392" width="480" height="12" rx="6" fill="#e5ebf2"/>
+
+  <!-- ліва людина -->
+  <g>
+    <path d="M132 396 q0 -104 82 -104 q82 0 82 104 z" fill="url(#shirt1)"/>
+    <rect x="192" y="252" width="36" height="42" rx="15" fill="#f0bd97"/>
+    <circle cx="210" cy="212" r="50" fill="#f6c9a8"/>
+
+    <!-- волосся -->
+    <path d="M158 218 q-4 -64 52 -66 q56 2 52 66 q-10 -36 -52 -36 q-42 0 -52 36 z" fill="#54392b"/>
+    <path d="M158 208 q-8 32 2 52 q11 10 16 -4 q-9 -24 -5 -48 z" fill="#54392b"/>
+    <path d="M262 208 q8 32 -2 52 q-11 10 -16 -4 q9 -24 5 -48 z" fill="#54392b"/>
+    <circle cx="262" cy="160" r="14" fill="#54392b"/>
+
+    <!-- навушники -->
+    <path d="M160 204 a50 50 0 0 1 100 0" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round"/>
+    <rect x="153" y="198" width="14" height="32" rx="7" fill="#333"/>
+    <rect x="253" y="198" width="14" height="32" rx="7" fill="#333"/>
+    <path d="M160 230 q0 22 22 26" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="184" cy="257" r="4.5" fill="#333"/>
+
+    <!-- обличчя -->
+    <circle cx="192" cy="214" r="4.5" fill="#333"/>
+    <circle cx="228" cy="214" r="4.5" fill="#333"/>
+    <path d="M198 234 q12 10 24 0" fill="none" stroke="#b96b4a" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="180" cy="228" r="6" fill="#f0a58c" opacity="0.7"/>
+    <circle cx="240" cy="228" r="6" fill="#f0a58c" opacity="0.7"/>
+  </g>
+
+  <!-- права людина -->
+  <g>
+    <path d="M312 396 q0 -104 82 -104 q82 0 82 104 z" fill="url(#shirt2)"/>
+    <rect x="372" y="252" width="36" height="42" rx="15" fill="#e8b48c"/>
+    <circle cx="390" cy="212" r="50" fill="#eec09a"/>
+
+    <!-- волосся -->
+    <path d="M340 210 q-4 -58 50 -58 q54 0 50 58 q-12 -32 -50 -32 q-38 0 -50 32 z" fill="#2f2a28"/>
+    <path d="M340 202 q-5 24 1 38 q8 7 12 -3 q-6 -18 -3 -35 z" fill="#2f2a28"/>
+    <path d="M440 202 q5 24 -1 38 q-8 7 -12 -3 q6 -18 3 -35 z" fill="#2f2a28"/>
+
+    <!-- навушники -->
+    <path d="M340 204 a50 50 0 0 1 100 0" fill="none" stroke="#333" stroke-width="7" stroke-linecap="round"/>
+    <rect x="333" y="198" width="14" height="32" rx="7" fill="#333"/>
+    <rect x="433" y="198" width="14" height="32" rx="7" fill="#333"/>
+    <path d="M440 230 q0 22 -22 26" fill="none" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="416" cy="257" r="4.5" fill="#333"/>
+
+    <!-- обличчя -->
+    <circle cx="372" cy="214" r="4.5" fill="#333"/>
+    <circle cx="408" cy="214" r="4.5" fill="#333"/>
+    <path d="M378 234 q12 10 24 0" fill="none" stroke="#a85a3b" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="360" cy="228" r="6" fill="#d99372" opacity="0.6"/>
+    <circle cx="420" cy="228" r="6" fill="#d99372" opacity="0.6"/>
+  </g>
+
+  <!-- ноутбуки -->
+  <g>
+    <path d="M138 392 L152 326 Q154 320 161 320 H259 Q266 320 268 326 L282 392 Z" fill="#3f5166"/>
+    <rect x="161" y="330" width="98" height="52" rx="5" fill="#4d6278"/>
+    <circle cx="210" cy="356" r="8" fill="#a9c7dd" opacity="0.55"/>
+    <rect x="132" y="392" width="156" height="8" rx="4" fill="#2f3e50"/>
+  </g>
+  <g>
+    <path d="M318 392 L332 326 Q334 320 341 320 H439 Q446 320 448 326 L462 392 Z" fill="#3f5166"/>
+    <rect x="341" y="330" width="98" height="52" rx="5" fill="#4d6278"/>
+    <circle cx="390" cy="356" r="8" fill="#a9c7dd" opacity="0.55"/>
+    <rect x="312" y="392" width="156" height="8" rx="4" fill="#2f3e50"/>
+  </g>
+</svg>
